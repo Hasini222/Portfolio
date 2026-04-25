@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI';
+}
+
+body {
+    background: #0a0f2c;
+    color: white;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT */
+.left {
+    width: 30%;
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(135deg, #0a0f2c, #5f4bdb);
+}
+
+#name {
+    font-size: 40px;
+    text-shadow: 0 0 10px #c4b5fd;
+}
+
+.college {
+    color: #ddd;
+    font-size: 14px;
+}
+
+.role {
+    color: #c4b5fd;
+    margin: 10px 0;
+}
+
+.desc {
+    margin: 20px 0;
+}
+
+/* PHOTO */
+.photo img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #c4b5fd;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Animation */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+/* RIGHT */
+.right {
+    width: 70%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 20px;
+    background: #f5f5f5;
+    color: black;
+}
+
+/* Boxes */
+.box {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Skills */
+.skills {
+    margin: 10px 0;
+}
+
+.skills span {
+    display: inline-block;
+    background: #eee;
+    padding: 6px 10px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+/* Projects */
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card {
+    background: #eee;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* Contact */
+.contact input,
+.contact textarea {
+    width: 100%;
+    margin: 5px 0;
+    padding: 6px;
+}
+
+.contact button {
+    margin-top: 5px;
+    padding: 8px;
+    background: #5f4bdb;
+    color: white;
+    border: none;
+}
+
+#msg {
+    color: green;
+    margin-top: 5px;
+}
